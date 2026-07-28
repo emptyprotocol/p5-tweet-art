@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>p5.js one-tweet art</title>
+<script src="https://cdn.jsdelivr.net/npm/p5@2/lib/p5.min.js"></script>
+<style>
+  html,body{margin:0;height:100%;background:#000;}
+  body{display:grid;place-items:center;}
+  canvas{display:block;width:min(96vw,96vh)!important;height:min(96vw,96vh)!important;}
+  .bar{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:9;
+    display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+  .bar a{padding:8px 15px;border:1px solid #ffb454;border-radius:999px;
+    color:#ffb454;background:rgba(0,0,0,.55);backdrop-filter:blur(3px);white-space:nowrap;
+    font:600 12px/1 system-ui,"Segoe UI","Hiragino Kaku Gothic ProN",sans-serif;
+    text-decoration:none;transition:.12s}
+  .bar a:hover{background:#ffb454;color:#1a1200}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a href="playground.html">パラメータをいじる →</a>
+  <a href="https://x.com/yuruyurau/status/2080977918914969636" target="_blank" rel="noopener noreferrer">原作 @yuruyurau — 元の投稿を見る ↗</a>
+</div>
+<script>
+a=(y,d=mag(k=(4+cos(i/9-t*2))*cos(i/35),e=y/7-13)+sin(e/9+t/2)-4)=>point((q=2*sin(k*3)-y/35*k*(9+k*sin(cos(e)*9-d*2+t)))+40*cos(c=d-t)+200,q*sin(c)+d*35)
+t=0,draw=$=>{t||createCanvas(w=400,w);background(9).stroke(w,96);for(t+=PI/80,i=1e4;i--;)a(i/235)}//
+</script>
+</body>
+</html>
